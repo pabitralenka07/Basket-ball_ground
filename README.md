@@ -1,8 +1,8 @@
 <div align="center">
 
-# Volley Arena: Interactive 3D Stadium Seat Map & Ticketing Experience
+# BasketBall Arena: Interactive 3D Stadium Seat Map & Ticketing Experience
 
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Volley__ground-181717?style=flat&logo=github&logoColor=white)](https://github.com/pabitralenka07/Volley_ground)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Basket--ball__ground-181717?style=flat&logo=github&logoColor=white)](https://github.com/pabitralenka07/Basket-ball_ground)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![JavaScript](https://img.shields.io/badge/JavaScript-ES%20Modules-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![React](https://img.shields.io/badge/React-18.3.1-61DAFB?style=flat&logo=react&logoColor=black)](https://react.dev/)
@@ -12,7 +12,7 @@
 
 **An interactive WebGL 3D arena seat-selection and first-person seat-view preview web app built with React, Three.js, React Three Fiber, Zustand, and Vite.**
 
-<!-- TODO: Replace with live hosted URL after deploying to Vercel (e.g. [Live Demo](https://volley-ground.vercel.app)) -->
+<!-- TODO: Replace with live hosted URL after deploying to Vercel (e.g. [Live Demo](https://basket-ball-ground.vercel.app)) -->
 <!-- TODO: Add preview screenshot / GIF here -->
 [Overview](#-overview) • [Architecture](#-system-architecture) • [Quick Start](#-quick-start-local-development) • [Deployment](#-deployment)
 
@@ -40,7 +40,7 @@
 
 ## 🚀 Overview
 
-Volley Arena lets event-goers explore a 56-section indoor arena in real-time 3D, inspect exact sightlines from any seat before purchasing, and manage their ticket cart in a responsive HUD.
+BasketBall Arena lets event-goers explore a 56-section indoor arena in real-time 3D, inspect exact sightlines from any seat before purchasing, and manage their ticket cart in a responsive HUD.
 
 - **Explore in True 3D**: Orbit smoothly around a procedurally generated superellipse arena with Lower Bowl, Premium Suite, and Upper Level tiers plus dynamic court and concert configurations.
 - **Preview Seat Sightlines**: Fly from the arena overview straight into any seat's eye-level 360° POV (`y + 1.17`) with center-hung jumbotron visibility and constrained pan/zoom controls.
@@ -120,7 +120,7 @@ All state, geometry, inventory, and WebGL rendering run client-side in the brows
 ## 📂 Project Directory Structure
 
 ```text
-Volley_ground/
+Basket-ball_ground/
 ├── index.html                  # App shell, metadata, and root mount point
 ├── package.json                # Dependencies and Vite npm scripts
 ├── vite.config.js              # Vite React plugin config and relative base ("./")
@@ -180,8 +180,8 @@ Volley_ground/
 
 ```bash
 # Clone the repository
-git clone https://github.com/pabitralenka07/Volley_ground.git
-cd Volley_ground
+git clone https://github.com/pabitralenka07/Basket-ball_ground.git
+cd Basket-ball_ground
 
 # Install dependencies
 npm install
@@ -238,8 +238,8 @@ Observed build verification output:
 This repository is configured as a standard **Vite** static single-page application (`"build": "vite build"` outputting to `dist/`, with `base: "./"` in `vite.config.js`), so **no `vercel.json` is required** for root deployment on Vercel.
 
 ### Deploy to Vercel (via GitHub)
-1. Push your changes to `https://github.com/pabitralenka07/Volley_ground`.
-2. Open [Vercel New Project](https://vercel.com/new) and import `pabitralenka07/Volley_ground`.
+1. Push your changes to `https://github.com/pabitralenka07/Basket-ball_ground`.
+2. Open [Vercel New Project](https://vercel.com/new) and import `pabitralenka07/Basket-ball_ground`.
 3. Keep the auto-detected **Vite** preset (`Build Command`: `npm run build`, `Output Directory`: `dist`) and click **Deploy**.
 
 For CLI-based workflows, see the [Vercel Deployments documentation](https://vercel.com/docs/deployments).
@@ -250,7 +250,7 @@ For CLI-based workflows, see the [Vercel Deployments documentation](https://verc
 
 Contributions are welcome!
 
-1. Fork the repository (`https://github.com/pabitralenka07/Volley_ground`).
+1. Fork the repository (`https://github.com/pabitralenka07/Basket-ball_ground`).
 2. Create a feature branch (`git checkout -b feat/your-feature`).
 3. Commit your changes (`git commit -m "feat: add your feature"`).
 4. Push to your fork (`git push origin feat/your-feature`) and open a Pull Request.
@@ -259,7 +259,7 @@ Contributions are welcome!
 
 ## 📄 License
 
-Volley Arena is open-source software licensed under the [MIT License](LICENSE).
+BasketBall Arena is open-source software licensed under the [MIT License](LICENSE).
 
 ---
 

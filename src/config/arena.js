@@ -1,6 +1,6 @@
 export const ARENA_CONFIG = {
-  name: "VOLLEY ARENA",
-  short: "VOLLEY",
+  name: "BASKETBALL ARENA",
+  short: "BASKETBALL",
   city: "Mumbai",
   locale: "en-US",
   currency: "USD",
