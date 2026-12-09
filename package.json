@@ -2,6 +2,8 @@
   "name": "orion-arena",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
+  "author": "Pabitra Lenka",
   "type": "module",
   "scripts": {
     "dev": "vite",
